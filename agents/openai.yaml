@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Designer"
+  short_description: "Clarify and brief Codex Skill designs before creation."
+  default_prompt: "Use $skill-designer to clarify this Skill idea and produce a handoff summary for the official skill-creator workflow."
